@@ -48,7 +48,7 @@ namespace PixelArena
         }
 
 
-        public void MostrarFicha()
+        public virtual void MostrarFicha()
         {
             Console.WriteLine($"Nombre: {nombre}");
             Console.WriteLine($"Vida: {vida}");
@@ -56,7 +56,7 @@ namespace PixelArena
             Console.WriteLine($"Defensa: {defensa}");
         }
 
-        public void Atacar()
+        public virtual void Atacar()
         {
             Console.WriteLine($"{nombre}, va a atacar");
         }
